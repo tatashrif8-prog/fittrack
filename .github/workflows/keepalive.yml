@@ -11,6 +11,5 @@ jobs:
     steps:
       - name: Small read from the database
         run: |
-          curl -fsS "https://hsvftzqzfdkwceejzycx.supabase.co/rest/v1/ft_catalog?select=id&limit=1" \
-            -H "apikey: sb_publishable_EbQ-Almgeab7DSvSfpCddA_BhZbb9Su" \
-            -H "Authorization: Bearer sb_publishable_EbQ-Almgeab7DSvSfpCddA_BhZbb9Su"
+          curl -sS -i "https://hsvftzqzfdkwceejzycx.supabase.co/rest/v1/ft_catalog?select=id&limit=1" \
+            -H "apikey: YOUR_PUBLISHABLE_KEY"
