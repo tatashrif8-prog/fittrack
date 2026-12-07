@@ -1,6 +1,6 @@
 /* FitTrack service worker: the app opens offline, and updates arrive as soon as you are online.
    Bump VERSION when you upload a new index.html if you ever see an old copy. */
-const VERSION = 'ft-v2';
+const VERSION = 'ft-v3';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));
